@@ -1,0 +1,4 @@
+spotify
+vscodium
+yay
+yay-debug
